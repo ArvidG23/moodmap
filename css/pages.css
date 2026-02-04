@@ -1,0 +1,225 @@
+.hero{
+  display:grid; gap:14px;
+}
+.heroHeader{
+  display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;
+}
+.heroTitle{font-size:30px; line-height:1.05}
+.sub{opacity:.78}
+
+.onboard{
+  min-height: calc(100vh - 120px);
+  display:grid; place-items:center;
+}
+.onboardCard{
+  width:min(820px, 100%);
+  padding:18px;
+}
+.slideWrap{display:grid; gap:14px}
+.slideVisual{
+  height:220px;
+  border-radius: 22px;
+  background:
+    radial-gradient(120px 120px at 20% 30%, rgba(109,207,255,.55), transparent 60%),
+    radial-gradient(160px 160px at 80% 35%, rgba(104,163,255,.50), transparent 60%),
+    linear-gradient(135deg, rgba(255,255,255,.8), rgba(255,255,255,.55));
+  border:1px solid rgba(33,53,72,.10);
+  box-shadow: var(--shadow2);
+  display:grid; place-items:center;
+}
+.ring{
+  width:150px; height:150px; border-radius:999px;
+  background: conic-gradient(from 120deg, rgba(109,207,255,.95), rgba(104,163,255,.95), rgba(109,207,255,.95));
+  display:grid; place-items:center;
+  box-shadow: var(--shadow);
+  position:relative;
+  z-index:0;
+}
+.ring::after{
+  content:"";
+  position:absolute; inset:22px;
+  background: rgba(255,255,255,.90);
+  border-radius:999px;
+  box-shadow: inset 0 0 0 1px rgba(33,53,72,.08);
+  z-index:0;
+  pointer-events:none;
+}
+.ringInner{
+  position:relative;
+  font-size:34px; font-weight:900;
+  z-index:1;
+}
+.dots{display:flex; gap:6px; align-items:center; justify-content:center; margin-top:6px}
+.dot{width:8px; height:8px; border-radius:99px; background: rgba(33,53,72,.18)}
+.dot.active{background: linear-gradient(135deg, var(--pin1), var(--pin2))}
+
+.sectionTitle{margin-bottom:8px}
+.split{
+  display:grid; gap:14px;
+}
+@media (min-width: 860px){
+  .split{grid-template-columns: 1.1fr .9fr}
+}
+
+.moodGrid{
+  display:grid; gap:10px;
+  grid-template-columns: repeat(3, 1fr);
+}
+@media (max-width: 420px){
+  .moodGrid{grid-template-columns: repeat(2, 1fr)}
+}
+.moodBtn{
+  padding:12px 10px;
+  border-radius: 18px;
+  border:1px solid rgba(33,53,72,.12);
+  background: rgba(255,255,255,.70);
+  cursor:pointer;
+  display:flex; align-items:center; gap:10px;
+  transition: transform .12s ease, background .12s ease;
+}
+.moodBtn:hover{transform: translateY(-1px)}
+.moodBtn.active{background: rgba(109,207,255,.20)}
+.moodEmoji{font-size:20px}
+.rangeRow{display:flex; align-items:center; gap:12px}
+.range{
+  width:100%;
+}
+.rangeValue{
+  width:42px; text-align:center; font-weight:900;
+  padding:8px 10px; border-radius:14px;
+  background: rgba(33,53,72,.08);
+  border:1px solid rgba(33,53,72,.10);
+}
+.calendar{
+  display:grid; gap:8px;
+}
+.calHead{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+}
+.calGrid{
+  display:grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap:8px;
+}
+.calCell{
+  height:44px;
+  border-radius:14px;
+  border:1px solid rgba(33,53,72,.10);
+  background: rgba(255,255,255,.70);
+  display:flex; align-items:center; justify-content:center;
+  font-weight:800;
+  cursor:pointer;
+  position:relative;
+}
+.calCell.muted{opacity:.35; cursor:default}
+.calCell .mini{
+  position:absolute; bottom:6px; right:6px;
+  width:10px; height:10px; border-radius:99px;
+  background: rgba(33,53,72,.18);
+}
+.calCell .mini.m1{background:#FFB84D}
+.calCell .mini.m2{background:#6ACAFF}
+.calCell .mini.m3{background:#7DE2A1}
+.calCell .mini.m4{background:#FF6FAE}
+.calCell .mini.m5{background:#7A73FF}
+.calCell .mini.m6{background:#FF7A6B}
+
+.list{display:grid; gap:10px}
+.item{
+  padding:14px;
+  border-radius: 18px;
+  border:1px solid rgba(33,53,72,.10);
+  background: rgba(255,255,255,.72);
+}
+.itemTop{display:flex; align-items:center; justify-content:space-between; gap:10px}
+.smallMeta{font-size:12px; opacity:.75}
+.chatBox{
+  height:320px;
+  border-radius: 18px;
+  border:1px solid rgba(33,53,72,.10);
+  background: rgba(255,255,255,.72);
+  padding:12px;
+  overflow:auto;
+  display:flex; flex-direction:column; gap:10px;
+}
+.bubble{
+  max-width: 78%;
+  padding:10px 12px;
+  border-radius: 18px;
+  background: rgba(33,53,72,.08);
+  border:1px solid rgba(33,53,72,.10);
+}
+.bubble.me{
+  align-self:flex-end;
+  background: rgba(109,207,255,.22);
+  border-color: rgba(104,163,255,.18);
+}
+.footerNote{font-size:12px; opacity:.75}
+
+
+/* Campus segmented control */
+.seg{
+  display:flex;
+  background: rgba(33,53,72,.06);
+  border:1px solid rgba(33,53,72,.10);
+  border-radius: 16px;
+  padding:6px;
+  gap:6px;
+}
+.segBtn{
+  flex:1;
+  border:none;
+  background: transparent;
+  padding:10px 10px;
+  border-radius: 12px;
+  font-weight:800;
+  color: var(--dark);
+  cursor:pointer;
+  transition: background .12s ease, transform .12s ease;
+}
+.segBtn:hover{background: rgba(255,255,255,.60)}
+.segBtn.active{
+  background: linear-gradient(135deg, rgba(109,207,255,.35), rgba(104,163,255,.35));
+  outline:1px solid rgba(104,163,255,.35);
+}
+
+/* Sounds */
+.breathWrap{display:grid; place-items:center}
+.breathRing{
+  width: 180px; height: 180px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.70);
+  border: 1px solid rgba(33,53,72,.12);
+  box-shadow: var(--shadow2);
+  display:grid; place-items:center;
+  position:relative;
+  overflow:hidden;
+}
+.breathRing::before{
+  content:"";
+  position:absolute; inset:12px;
+  border-radius:999px;
+  border: 2px dashed rgba(104,163,255,.35);
+}
+.breathLabel{
+  font-weight:900;
+  color: var(--dark);
+  text-align:center;
+}
+.breathRing.inhale{transform: scale(1.08); transition: transform 4s linear}
+.breathRing.hold{transform: scale(1.08); transition: transform 2s linear}
+.breathRing.exhale{transform: scale(0.96); transition: transform 6s linear}
+
+.timer{
+  font-size: 44px;
+  font-weight: 900;
+  letter-spacing: -0.02em;
+  color: var(--dark);
+  margin: 8px 0 10px 0;
+}
+
+
+/* Focus preset labels */
+.presetBtn{display:flex;flex-direction:column;align-items:center;gap:4px;line-height:1;padding:10px 12px;}
+.presetNum{font-weight:900;font-size:14px;}
+.presetLbl{font-size:11px;opacity:.75;white-space:nowrap;}

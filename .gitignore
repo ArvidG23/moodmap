@@ -1,0 +1,29 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+ehthumbs.db
+desktop.ini
+
+# Carpetas temporales
+node_modules/
+dist/
+build/
+temp/
+*.log
+
+# Archivos de sistema operativo y editores
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# VS Code
+.vscode/
+
+# Mac OS
+__MACOSX/
+
+# Archivos de audio originales, si no quieres subirlos todos
+assets/audio/*.mp3
+assets/audio/*.m4a
+assets/audio/*.opus
